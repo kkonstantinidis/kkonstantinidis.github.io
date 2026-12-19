@@ -4,10 +4,16 @@ icon: fas fa-briefcase
 order: 2
 ---
 
-## Research Scientist at Meta (Facebook)
-Menlo Park, CA | 12/2023 – Present  
+## Senior Research Scientist at Meta (Facebook)
+Menlo Park, CA | 12/2023 – Present
 
-I work on the Marketplace Recommendation & Delivery Infrastructure team building highly-scalable data pipelines to compute, store, and retrieve machine learning features & training data, primarily in C++ and Python. Also, I implement system changes, flexible APIs, and monitoring to improve the latency and reliability of offline and online feature serving.
+I work on the Marketplace Recommendation & Delivery Infrastructure building highly-scalable ML pipelines for feature extraction/serving/logging, item ranking and training data generation, primarily in C++ and Python. Drove LLM-assisted Offline-to-Online conversion workstream of 6+ engineers to holistically monitor and fix offline-to-online topline metric conversion.
+- Independently landed multiple capacity efficiency wins: ∼**$4,828,000/year** capex savings, 73% latency reduction, **2,500+** host savings, **5.9×** compilation speedup, **32.9PB** of data warehouse storage.
+- Developed _AutoScaling_ solution achieving **97.7%** load-testing health and **4.5 → 0.1** lagging incidents/month.
+- Built DAG framework for RecSys training data generation supporting realtime model prediction, feature fetching and request
+optimization supporting **14**+ usecases including CTR, CVR, 3rd-party products (eBay), and in-feed recommendations.
+- Developed ML feature infra for the following usecases: user sequential features, media ranking, privacy compliance, multi-model support for realtime user embeddings.
+- Implemented realtime _detection_ for lagging, coverage, and quality issues of features across Marketplace & Dating; work recognized at Facebook level. Led _Oncall Efficiency_ across **3** teams, bringing false-positive-rate from **27% → 10%**.
 
 ## Software Engineer, Platform at C3 AI
 Redwood City, CA | 09/2022 – 11/2023  
