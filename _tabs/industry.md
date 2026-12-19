@@ -8,7 +8,7 @@ order: 2
 Menlo Park, CA | 12/2023 – Present
 
 I work on the Marketplace Recommendation & Delivery Infrastructure building highly-scalable ML pipelines for feature extraction/serving/logging, item ranking and training data generation, primarily in C++ and Python. Drove LLM-assisted Offline-to-Online conversion workstream of 6+ engineers to holistically monitor and fix offline-to-online topline metric conversion.
-- Independently landed multiple capacity efficiency wins: ∼**$4,828,000/year** capex savings, 73% latency reduction, **2,500+** host savings, **5.9×** compilation speedup, **32.9PB** of data warehouse storage.
+- Independently landed multiple capacity efficiency wins: ∼**$4,828,000/year** capex savings, **73%** latency reduction, **2,500+** host savings, **5.9×** compilation speedup, **32.9PB** of data warehouse storage.
 - Developed _AutoScaling_ solution achieving **97.7%** load-testing health and **4.5 → 0.1** lagging incidents/month.
 - Built DAG framework for RecSys training data generation supporting realtime model prediction, feature fetching and request
 optimization supporting **14**+ usecases including CTR, CVR, 3rd-party products (eBay), and in-feed recommendations.
